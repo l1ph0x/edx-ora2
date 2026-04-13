@@ -31,11 +31,11 @@ DATABASES = {
 # timezone as the operating system.
 # If running in a Windows environment this must be set to the same as your
 # system time zone.
-TIME_ZONE = 'America/New_York'
+TIME_ZONE = 'Asia/Tbilisi'
 
 # Language code for this installation. All choices can be found here:
 # http://www.i18nguy.com/unicode/language-identifiers.html
-LANGUAGE_CODE = 'en-us'
+LANGUAGE_CODE = 'ka'
 
 SITE_ID = 1
 
@@ -166,7 +166,7 @@ FEATURES = {
 
     # Set to True to enable copying/reusing rubric data
     # See: https://openedx.atlassian.net/browse/EDUCATOR-5751
-    'ENABLE_ORA_RUBRIC_REUSE': False,
+    'ENABLE_ORA_RUBRIC_REUSE': True,
 
     # Set to True to enable selectable learners in waiting step list
     # See: https://github.com/openedx/edx-ora2/pull/2025

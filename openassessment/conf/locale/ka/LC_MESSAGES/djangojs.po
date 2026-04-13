@@ -2,7 +2,7 @@
 # edX translation file
 # Copyright (C) 2018 edX
 # This file is distributed under the GNU AFFERO GENERAL PUBLIC LICENSE.
-# 
+#
 # Translators:
 # Giorgi Goderdzishvili <biggeorgian@gmail.com>, 2016
 # Salome Gegeshidze <geges0@bp.com>, 2016
@@ -11,14 +11,15 @@ msgstr ""
 "Project-Id-Version: edx-platform\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-01-14 18:37+0000\n"
-"PO-Revision-Date: 2014-06-11 13:04+0000\n"
-"Last-Translator: Giorgi Goderdzishvili <biggeorgian@gmail.com>, 2016\n"
+"PO-Revision-Date: 2026-04-13 14:13+0400\n"
+"Last-Translator: Lasha Kokilashvili <lasha.kokilashvili@gmail.com>\n"
 "Language-Team: Georgian (http://app.transifex.com/open-edx/edx-platform/language/ka/)\n"
+"Language: ka\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Language: ka\n"
-"Plural-Forms: nplurals=2; plural=(n!=1);\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Generator: Poedit 3.9\n"
 
 #: xblock/static/dist/openassessment-lms.b328608c93fb0f4c9b64.js:8
 #: xblock/static/dist/openassessment-studio.d576fb212cefa2e4b720.js:1
@@ -49,7 +50,7 @@ msgstr "პასუხის გაგზავნა ვერ მოხერ
 #: xblock/static/dist/openassessment-studio.d576fb212cefa2e4b720.js:1
 #: xblock/static/js/src/oa_server.js:237
 msgid "Please check your internet connection."
-msgstr ""
+msgstr "გთხოვთ, შეამოწმოთ თქვენი ინტერნეტ კავშირი."
 
 #: xblock/static/dist/openassessment-lms.b328608c93fb0f4c9b64.js:8
 #: xblock/static/dist/openassessment-studio.d576fb212cefa2e4b720.js:1
@@ -68,7 +69,7 @@ msgstr "შეფასების გაგზავნა ვერ მოხ
 #: xblock/static/dist/openassessment-studio.d576fb212cefa2e4b720.js:1
 #: xblock/static/js/src/oa_server.js:424
 msgid "One or more rescheduling tasks failed."
-msgstr "ერთი, ან მეტი დავალების ხელახლა გაშვება ვერ მოხერხდა. "
+msgstr "ერთი, ან მეტი დავალების ხელახლა გაშვება ვერ მოხერხდა."
 
 #: xblock/static/dist/openassessment-lms.b328608c93fb0f4c9b64.js:8
 #: xblock/static/dist/openassessment-studio.d576fb212cefa2e4b720.js:1
@@ -92,7 +93,7 @@ msgstr "ატვირთვის url არ იძებნება."
 #: xblock/static/dist/openassessment-studio.d576fb212cefa2e4b720.js:1
 #: xblock/static/js/src/oa_server.js:550 xblock/static/js/src/oa_server.js:569
 msgid "Server error."
-msgstr ""
+msgstr "სერვერის შეცდომა."
 
 #: xblock/static/dist/openassessment-lms.b328608c93fb0f4c9b64.js:8
 #: xblock/static/dist/openassessment-studio.d576fb212cefa2e4b720.js:1
@@ -110,173 +111,170 @@ msgstr "შეფასების სისტემაში წარდგ�
 #: xblock/static/dist/openassessment-studio.d576fb212cefa2e4b720.js:1
 #: xblock/static/js/src/oa_server.js:671
 msgid "Multiple teams returned for course"
-msgstr ""
+msgstr "კურსზე რამდენიმე გუნდი დაბრუნდა"
 
 #: xblock/static/dist/openassessment-lms.b328608c93fb0f4c9b64.js:8
 #: xblock/static/dist/openassessment-studio.d576fb212cefa2e4b720.js:1
 #: xblock/static/js/src/oa_server.js:678
 msgid "Could not load teams information."
-msgstr ""
+msgstr "გუნდების ინფორმაციის ჩატვირთვა ვერ მოხერხდა."
 
 #: xblock/static/dist/openassessment-lms.b328608c93fb0f4c9b64.js:8
 #: xblock/static/dist/openassessment-studio.d576fb212cefa2e4b720.js:1
 #: xblock/static/js/src/oa_server.js:700
 msgid "User lookup failed"
-msgstr ""
+msgstr "მომხმარებლის ძებნა ვერ მოხერხდა"
 
 #: xblock/static/dist/openassessment-lms.b328608c93fb0f4c9b64.js:8
 #: xblock/static/dist/openassessment-studio.d576fb212cefa2e4b720.js:1
 #: xblock/static/js/src/oa_server.js:705
 msgid "Error when looking up username"
-msgstr ""
+msgstr "შეცდომა მომხმარებლის სახელის ძიებისას"
 
 #: xblock/static/dist/openassessment-lms.b328608c93fb0f4c9b64.js:8
 #: xblock/static/dist/openassessment-studio.d576fb212cefa2e4b720.js:1
 #: xblock/static/js/src/oa_server.js:729
 msgid "Failed to clone rubric"
-msgstr ""
+msgstr "რუბრიკის კლონირება ვერ მოხერხდა"
 
 #: xblock/static/dist/openassessment-lms.b328608c93fb0f4c9b64.js:319
 #: xblock/static/js/src/lms/oa_course_items_listing.js:61
 msgid "View and grade responses"
-msgstr ""
+msgstr "პასუხების ნახვა და შეფასება"
 
 #: xblock/static/dist/openassessment-lms.b328608c93fb0f4c9b64.js:319
 #: xblock/static/js/src/lms/oa_course_items_listing.js:61
 msgid "Demo the new Grading Experience"
-msgstr ""
+msgstr "ახალი შეფასების გამოცდილების დემონსტრირება"
 
 #: xblock/static/dist/openassessment-lms.b328608c93fb0f4c9b64.js:319
 msgid "Unit Name"
-msgstr ""
+msgstr "ერთეულის სახელი"
 
 #: xblock/static/dist/openassessment-lms.b328608c93fb0f4c9b64.js:319
 msgid "Units"
-msgstr ""
+msgstr "საზომი ერთეულები"
 
 #: xblock/static/dist/openassessment-lms.b328608c93fb0f4c9b64.js:319
 msgid "Assessment"
-msgstr ""
+msgstr "შეფასება"
 
 #: xblock/static/dist/openassessment-lms.b328608c93fb0f4c9b64.js:319
 msgid "Assessments"
-msgstr ""
+msgstr "შეფასებები"
 
 #: xblock/static/dist/openassessment-lms.b328608c93fb0f4c9b64.js:319
 msgid "Total Responses"
-msgstr ""
+msgstr "სულ პასუხები"
 
 #: xblock/static/dist/openassessment-lms.b328608c93fb0f4c9b64.js:319
 msgid "Training"
-msgstr ""
+msgstr "გაკვეთილები"
 
 #: xblock/static/dist/openassessment-lms.b328608c93fb0f4c9b64.js:319
 msgid "Peer"
-msgstr ""
+msgstr "თანაკურსელი"
 
 #: xblock/static/dist/openassessment-lms.b328608c93fb0f4c9b64.js:319
 msgid "Self"
-msgstr ""
+msgstr "Self"
 
 #: xblock/static/dist/openassessment-lms.b328608c93fb0f4c9b64.js:319
 msgid "Waiting"
-msgstr ""
+msgstr "მოლოდინშია"
 
 #: xblock/static/dist/openassessment-lms.b328608c93fb0f4c9b64.js:319
 msgid "Staff"
-msgstr ""
+msgstr "სანოტო ზოლი"
 
 #: xblock/static/dist/openassessment-lms.b328608c93fb0f4c9b64.js:319
 msgid "Final Grade Received"
-msgstr ""
+msgstr "მიღებული საბოლოო შეფასება"
 
 #: xblock/static/dist/openassessment-lms.b328608c93fb0f4c9b64.js:319
 msgid "Staff Grader"
-msgstr ""
+msgstr "პერსონალის გრეიდერი"
 
 #: xblock/static/dist/openassessment-lms.b328608c93fb0f4c9b64.js:319
 msgid "List of Open Assessments is unavailable"
-msgstr ""
+msgstr "ღია შეფასებების სია მიუწვდომელია"
 
 #: xblock/static/dist/openassessment-lms.b328608c93fb0f4c9b64.js:319
 msgid "Please wait"
-msgstr ""
+msgstr "გთხოვთ, მოითმინოთ"
 
 #: xblock/static/dist/openassessment-lms.b328608c93fb0f4c9b64.js:319
 msgid "Block view is unavailable"
-msgstr ""
+msgstr "ბლოკის ხედი მიუწვდომელია"
 
 #: xblock/static/dist/openassessment-lms.b328608c93fb0f4c9b64.js:319
 msgid "Back to Full List"
-msgstr ""
+msgstr "სრულ სიაში დაბრუნება"
 
 #: xblock/static/dist/openassessment-lms.b328608c93fb0f4c9b64.js:377
 #: xblock/static/js/src/lms/oa_confirmation_alert.js:5
 msgid "Confirm"
-msgstr ""
+msgstr "დადასტურება"
 
 #: xblock/static/dist/openassessment-lms.b328608c93fb0f4c9b64.js:377
 #: xblock/static/js/src/lms/oa_confirmation_alert.js:7
 msgid "Cancel"
-msgstr ""
+msgstr "გაუქმება"
 
 #: xblock/static/dist/openassessment-lms.b328608c93fb0f4c9b64.js:377
 #: xblock/static/js/src/lms/oa_response.js:253
-msgid ""
-"There is still file upload in progress. Please wait until it is finished."
-msgstr ""
+msgid "There is still file upload in progress. Please wait until it is finished."
+msgstr "ფაილის ატვირთვა ჯერ კიდევ მიმდინარეობს. გთხოვთ, დაელოდოთ დასრულებას."
 
 #: xblock/static/dist/openassessment-lms.b328608c93fb0f4c9b64.js:377
 #: xblock/static/js/src/lms/oa_response.js:243
 msgid "Cannot submit empty response even everything is optional."
-msgstr ""
+msgstr "შეუძლებელია ცარიელი პასუხის გაგზავნა, ყველაფერი კი არასავალდებულოა."
 
 #: xblock/static/dist/openassessment-lms.b328608c93fb0f4c9b64.js:377
 #: xblock/static/js/src/lms/oa_response.js:235
 msgid "Please upload a file."
-msgstr ""
+msgstr "გთხოვთ ატვირთოთ ფაილი."
 
 #: xblock/static/dist/openassessment-lms.b328608c93fb0f4c9b64.js:377
 #: xblock/static/js/src/lms/oa_response.js:228
 msgid "Please provide a response."
-msgstr ""
+msgstr "გთხოვთ მოგვაწოდოთ პასუხი."
 
 #: xblock/static/dist/openassessment-lms.b328608c93fb0f4c9b64.js:377
 #: xblock/static/js/src/lms/oa_response.js:328
 msgid "No files selected for upload."
-msgstr ""
+msgstr "ასატვირთად ფაილი არ არის არჩეული."
 
 #: xblock/static/dist/openassessment-lms.b328608c93fb0f4c9b64.js:377
 #: xblock/static/js/src/lms/oa_response.js:335
 msgid "Please provide a description for each file you are uploading."
-msgstr ""
+msgstr "გთხოვთ, მიუთითოთ აღწერა თითოეული ფაილისთვის, რომელსაც ატვირთავთ."
 
 #: xblock/static/dist/openassessment-lms.b328608c93fb0f4c9b64.js:377
 #: xblock/static/js/src/lms/oa_response.js:344
 msgid "Your file has been deleted or path has been changed: "
-msgstr ""
+msgstr "თქვენი ფაილი წაიშალა ან შეიცვალა მდებარეობა: "
 
 #: xblock/static/dist/openassessment-lms.b328608c93fb0f4c9b64.js:377
 #: xblock/static/js/src/lms/oa_response.js:439
 msgid "Saving draft"
-msgstr ""
+msgstr "გადანახული მონახაზი"
 
 #: xblock/static/dist/openassessment-lms.b328608c93fb0f4c9b64.js:377
 #: xblock/static/js/src/lms/oa_response.js:446
-msgid ""
-"If you leave this page without saving or submitting your response, you will "
-"lose any work you have done on the response."
+msgid "If you leave this page without saving or submitting your response, you will lose any work you have done on the response."
 msgstr "თქვენი პასუხის შენახვის, ან გაგზავნის გარეშე გვერდის დატოვების შემთხვევაში თქვენი ნაშრომი დაიკარგება."
 
 #: xblock/static/dist/openassessment-lms.b328608c93fb0f4c9b64.js:377
 #: xblock/static/js/src/lms/oa_response.js:461
 msgid "Saving draft..."
-msgstr ""
+msgstr "მონახაზის შენახვა..."
 
 #: xblock/static/dist/openassessment-lms.b328608c93fb0f4c9b64.js:377
 #: xblock/static/js/src/lms/oa_response.js:477
 msgid "Draft saved!"
-msgstr ""
+msgstr "მონახაზი შენახულია!"
 
 #: xblock/static/dist/openassessment-lms.b328608c93fb0f4c9b64.js:377
 #: xblock/static/js/src/lms/oa_response.js:490
@@ -286,52 +284,48 @@ msgstr "შეცდომა"
 #: xblock/static/dist/openassessment-lms.b328608c93fb0f4c9b64.js:377
 #: xblock/static/js/src/lms/oa_response.js:511
 msgid "Confirm Submit Response"
-msgstr ""
+msgstr "დაადასტურეთ პასუხის გაგზავნა"
 
 #: xblock/static/dist/openassessment-lms.b328608c93fb0f4c9b64.js:377
 #: xblock/static/js/src/lms/oa_response.js:514
-msgid ""
-"You're about to submit your response for this assignment. After you submit "
-"this response, you can't change it or submit a new response."
+msgid "You're about to submit your response for this assignment. After you submit this response, you can't change it or submit a new response."
 msgstr "ახლა თქვენ აპირებთ თქვენი პასუხის შესაფასებლად გაგზავნას. პასუხების გაგზავნის შემდეგ, თქვენ ვეღარ შეძლებთ მის შეცვლას, ან ახალი პასუხის გაგზავნას."
 
 #: xblock/static/dist/openassessment-lms.b328608c93fb0f4c9b64.js:377
 #: xblock/static/js/src/lms/oa_response.js:589
 msgid "Individual file size must be {max_files_mb}MB or less."
-msgstr ""
+msgstr "ფაილის ინდივიდუალური ზომა უნდა იყოს {max_files_mb} მბ ან ნაკლები."
 
 #: xblock/static/dist/openassessment-lms.b328608c93fb0f4c9b64.js:377
 #: xblock/static/js/src/lms/oa_response.js:603
-msgid ""
-"File upload failed: unsupported file type. Only the supported file types can"
-" be uploaded. If you have questions, please reach out to the course team."
-msgstr ""
+msgid "File upload failed: unsupported file type. Only the supported file types can be uploaded. If you have questions, please reach out to the course team."
+msgstr "ფაილის ატვირთვა ჩაიშალა: მხარდაუჭერელი ფაილის ტიპი. შესაძლებელია მხოლოდ მხარდაჭერილი ფაილის ტიპების ატვირთვა. თუ თქვენ გაქვთ შეკითხვები, გთხოვთ, დაუკავშირდეთ კურსის გუნდს."
 
 #: xblock/static/dist/openassessment-lms.b328608c93fb0f4c9b64.js:377
 #: xblock/static/js/src/lms/oa_response.js:614
 msgid "The maximum number files that can be saved is "
-msgstr ""
+msgstr "ფაილების მაქსიმალური რაოდენობა, რომლის შენახვაც შესაძლებელია "
 
 #: xblock/static/dist/openassessment-lms.b328608c93fb0f4c9b64.js:377
 #: xblock/static/js/src/lms/oa_response.js:682
 #: xblock/static/js/src/lms/oa_response.js:688
 msgid "Describe "
-msgstr ""
+msgstr "აღწერეთ "
 
 #: xblock/static/dist/openassessment-lms.b328608c93fb0f4c9b64.js:377
 #: xblock/static/js/src/lms/oa_response.js:682
 msgid "(required):"
-msgstr ""
+msgstr "(აუცილებელია):"
 
 #: xblock/static/dist/openassessment-lms.b328608c93fb0f4c9b64.js:377
 #: xblock/static/js/src/lms/oa_response.js:702
 msgid "Thumbnail view of "
-msgstr ""
+msgstr "ესკიზების ხედი "
 
 #: xblock/static/dist/openassessment-lms.b328608c93fb0f4c9b64.js:377
 #: xblock/static/js/src/lms/oa_response.js:779
 msgid "Confirm Delete Uploaded File"
-msgstr ""
+msgstr "დაადასტურეთ ატვირთული ფაილის წაშლა"
 
 #: xblock/static/dist/openassessment-lms.b328608c93fb0f4c9b64.js:377
 #: xblock/static/js/src/lms/oa_response.js:804
@@ -339,12 +333,12 @@ msgid ""
 "Are you sure you want to delete the following file? It cannot be restored.\n"
 "File: "
 msgstr ""
+"დარწმუნებული ხართ, რომ გსურთ შემდეგი ფაილის წაშლა? მისი აღდგენა შეუძლებელია.\n"
+"ფაილი: "
 
 #: xblock/static/dist/openassessment-lms.b328608c93fb0f4c9b64.js:377
 #: xblock/static/js/src/lms/oa_self.js:138
-msgid ""
-"If you leave this page without submitting your self assessment, you will "
-"lose any work you have done."
+msgid "If you leave this page without submitting your self assessment, you will lose any work you have done."
 msgstr "თვითშეფასების გაგზავნის გარეშე გვერდის დატოვების შემთხვევაში, მთელი თქვენი ნაშრომი დაიკარგება."
 
 #: xblock/static/dist/openassessment-lms.b328608c93fb0f4c9b64.js:377
@@ -360,88 +354,76 @@ msgstr "აუცილებელია მსმენელის სახ�
 
 #: xblock/static/dist/openassessment-lms.b328608c93fb0f4c9b64.js:377
 #: xblock/static/js/src/lms/oa_staff_area.js:214
-msgid ""
-"This grade will be applied to all members of the team. Do you want to "
-"continue?"
-msgstr ""
+msgid "This grade will be applied to all members of the team. Do you want to continue?"
+msgstr "ეს შეფასება გამოყენებული იქნება გუნდის ყველა წევრზე. გსურთ გაგრძელება?"
 
 #: xblock/static/dist/openassessment-lms.b328608c93fb0f4c9b64.js:377
 #: xblock/static/js/src/lms/oa_staff_area.js:218
 msgid "Confirm Grade Team Submission"
-msgstr ""
+msgstr "დაადასტურეთ შეფასების გუნდის წარდგენა"
 
 #: xblock/static/dist/openassessment-lms.b328608c93fb0f4c9b64.js:377
 #: xblock/static/js/src/lms/oa_staff_area.js:304
 msgid "Error getting the number of ungraded responses"
-msgstr "შესაფასებელი პასუხების რაოდენობის დათვლისას შეცდომა დაფიქსირდა."
+msgstr "შესაფასებელი პასუხების რაოდენობის დათვლისას შეცდომა დაფიქსირდა"
 
 #: xblock/static/dist/openassessment-lms.b328608c93fb0f4c9b64.js:377
-msgid ""
-"If you leave this page without submitting your staff assessment, you will "
-"lose any work you have done."
+msgid "If you leave this page without submitting your staff assessment, you will lose any work you have done."
 msgstr "თანამშრომელთა შეფასებების ატვირთვის გარეშე გვერდის დატოვების შემთხვევაში, მთელი თქვენი ნაშრომი დაიკარგება."
 
 #: xblock/static/dist/openassessment-lms.b328608c93fb0f4c9b64.js:377
 #: xblock/static/js/src/lms/oa_training.js:130
 msgid "Feedback available for selection."
-msgstr ""
+msgstr "გამოხმაურება ხელმისაწვდომია შერჩევისთვის."
 
 #: xblock/static/dist/openassessment-lms.b328608c93fb0f4c9b64.js:377
 #: xblock/static/js/src/lms/oa_peer.js:217
-msgid ""
-"If you leave this page without submitting your peer assessment, you will "
-"lose any work you have done."
+msgid "If you leave this page without submitting your peer assessment, you will lose any work you have done."
 msgstr "კურსელების შეფასების გაგზავნის გარეშე მოცემული გვერდის დატოვება, მთელი თქვენი ნაშრომის დაკარგვას გამოიწვევს."
 
 #: xblock/static/dist/openassessment-lms.b328608c93fb0f4c9b64.js:383
 msgid "Refresh"
-msgstr ""
+msgstr "განახლება"
 
 #: xblock/static/dist/openassessment-lms.b328608c93fb0f4c9b64.js:383
 msgid "Username"
-msgstr ""
+msgstr "მომხმარებლის სახელი"
 
 #: xblock/static/dist/openassessment-lms.b328608c93fb0f4c9b64.js:383
 msgid "Peers Assessed"
-msgstr ""
+msgstr "თანატოლების შეფასება"
 
 #: xblock/static/dist/openassessment-lms.b328608c93fb0f4c9b64.js:383
 msgid "Peer Responses Received"
-msgstr ""
+msgstr "მიღებული თანატოლების პასუხები"
 
 #: xblock/static/dist/openassessment-lms.b328608c93fb0f4c9b64.js:383
 msgid "Time Spent On Current Step"
-msgstr ""
+msgstr "მიმდინარე საფეხურზე დახარჯული დრო"
 
 #: xblock/static/dist/openassessment-lms.b328608c93fb0f4c9b64.js:383
 msgid "Staff assessment"
-msgstr ""
+msgstr "პერსონალის შეფასება"
 
 #: xblock/static/dist/openassessment-lms.b328608c93fb0f4c9b64.js:383
 msgid "Grade Status"
-msgstr ""
+msgstr "კლასის სტატუსი"
 
 #: xblock/static/dist/openassessment-lms.b328608c93fb0f4c9b64.js:383
-msgid ""
-"The \"{name}\" problem is configured to require a minimum of {min_grades} "
-"peer grades, and asks to review {min_graded} peers."
-msgstr ""
+msgid "The \"{name}\" problem is configured to require a minimum of {min_grades} peer grades, and asks to review {min_graded} peers."
+msgstr "\"{name}\" პრობლემა კონფიგურირებულია ისე, რომ მოითხოვოს მინიმუმ {min_grades} თანატოლების შეფასება და ითხოვს {min_graded} თანატოლების გადახედვას."
 
 #: xblock/static/dist/openassessment-lms.b328608c93fb0f4c9b64.js:383
-msgid ""
-"There are currently {stuck_learners} learners in the waiting state, meaning "
-"they have not yet met all requirements for Peer Assessment. "
-msgstr ""
+msgid "There are currently {stuck_learners} learners in the waiting state, meaning they have not yet met all requirements for Peer Assessment. "
+msgstr "ამჟამად {stuck_learners} მოსწავლეა მომლოდინე მდგომარეობაში, რაც იმას ნიშნავს, რომ ისინი ჯერ არ აკმაყოფილებენ თანატოლების შეფასების ყველა მოთხოვნას. "
 
 #: xblock/static/dist/openassessment-lms.b328608c93fb0f4c9b64.js:383
-msgid ""
-"However, {overwritten_count} of these students have received a grade through"
-" the staff grade override tool already."
-msgstr ""
+msgid "However, {overwritten_count} of these students have received a grade through the staff grade override tool already."
+msgstr "თუმცა, ამ სტუდენტებიდან {overwritten_count}-მა უკვე მიიღო შეფასება პერსონალის კლასის გადალახვის ხელსაწყოს საშუალებით."
 
 #: xblock/static/dist/openassessment-lms.b328608c93fb0f4c9b64.js:383
 msgid "Error while fetching student data."
-msgstr ""
+msgstr "შეცდომა სტუდენტის მონაცემების ამოღებისას."
 
 #: xblock/static/dist/openassessment-lms.b328608c93fb0f4c9b64.js:383
 #: xblock/static/js/src/lms/oa_base.js:424
@@ -451,32 +433,32 @@ msgstr "არ იტვირთება"
 #: xblock/static/dist/openassessment-studio.d576fb212cefa2e4b720.js:25
 #: xblock/static/js/src/studio/oa_tiny_mce.js:66
 msgid "Paragraph"
-msgstr ""
+msgstr "პარაგრაფი"
 
 #: xblock/static/dist/openassessment-studio.d576fb212cefa2e4b720.js:25
 #: xblock/static/js/src/studio/oa_tiny_mce.js:66
 msgid "Preformatted"
-msgstr ""
+msgstr "წინასწარ დაფორმატებული"
 
 #: xblock/static/dist/openassessment-studio.d576fb212cefa2e4b720.js:25
 #: xblock/static/js/src/studio/oa_tiny_mce.js:66
 msgid "Heading 3"
-msgstr ""
+msgstr "სათაური 3"
 
 #: xblock/static/dist/openassessment-studio.d576fb212cefa2e4b720.js:25
 #: xblock/static/js/src/studio/oa_tiny_mce.js:66
 msgid "Heading 4"
-msgstr ""
+msgstr "სათაური 4"
 
 #: xblock/static/dist/openassessment-studio.d576fb212cefa2e4b720.js:25
 #: xblock/static/js/src/studio/oa_tiny_mce.js:66
 msgid "Heading 5"
-msgstr ""
+msgstr "სათაური 5"
 
 #: xblock/static/dist/openassessment-studio.d576fb212cefa2e4b720.js:25
 #: xblock/static/js/src/studio/oa_tiny_mce.js:66
 msgid "Heading 6"
-msgstr ""
+msgstr "სათაური 6"
 
 #: xblock/static/dist/openassessment-studio.d576fb212cefa2e4b720.js:25
 #: xblock/static/js/src/studio/oa_container_item.js:43
@@ -491,7 +473,7 @@ msgstr "არ არის შერჩეული"
 #: xblock/static/dist/openassessment-studio.d576fb212cefa2e4b720.js:25
 #: xblock/static/js/src/studio/oa_edit_rubric.js:124
 msgid "Problem cloning rubric"
-msgstr ""
+msgstr "პრობლემის კლონირების რუბრიკა"
 
 #: xblock/static/dist/openassessment-studio.d576fb212cefa2e4b720.js:25
 #: xblock/static/js/src/studio/oa_edit_listeners.js:100
@@ -500,11 +482,8 @@ msgstr "კრიტერიუმი დამატებულია"
 
 #: xblock/static/dist/openassessment-studio.d576fb212cefa2e4b720.js:25
 #: xblock/static/js/src/studio/oa_edit_listeners.js:102
-msgid ""
-"You have added a criterion. You will need to select an option for the "
-"criterion in the Learner Training step. To do this, click the Assessment "
-"Steps tab."
-msgstr ""
+msgid "You have added a criterion. You will need to select an option for the criterion in the Learner Training step. To do this, click the Assessment Steps tab."
+msgstr "თქვენ დაამატეთ კრიტერიუმი. თქვენ უნდა აირჩიოთ კრიტერიუმის ვარიანტი მოსწავლეთა ტრენინგის საფეხურში. ამისათვის დააწკაპუნეთ შეფასების ნაბიჯების ჩანართზე."
 
 #: xblock/static/dist/openassessment-studio.d576fb212cefa2e4b720.js:25
 #: xblock/static/js/src/studio/oa_edit_listeners.js:150
@@ -514,17 +493,12 @@ msgstr "ვარიანტი წაშლილია"
 
 #: xblock/static/dist/openassessment-studio.d576fb212cefa2e4b720.js:25
 #: xblock/static/js/src/studio/oa_edit_listeners.js:152
-msgid ""
-"You have deleted an option. That option has been removed from its criterion "
-"in the sample responses in the Learner Training step. You might have to "
-"select a new option for the criterion."
+msgid "You have deleted an option. That option has been removed from its criterion in the sample responses in the Learner Training step. You might have to select a new option for the criterion."
 msgstr "პასუხის ვარიანტი წაშლილია. ის ასევე ამოღებულია მსმენელთა სწავლების ეტაპის პასუხების მაგალითების კრიტერიუმიდან. შესაძლოა, მოგიწიოთ ამ კრიტერიუმისთვის პასუხის ახალი ვარიანტის შერჩევა."
 
 #: xblock/static/dist/openassessment-studio.d576fb212cefa2e4b720.js:25
 #: xblock/static/js/src/studio/oa_edit_listeners.js:188
-msgid ""
-"You have deleted all the options for this criterion. The criterion has been "
-"removed from the sample responses in the Learner Training step."
+msgid "You have deleted all the options for this criterion. The criterion has been removed from the sample responses in the Learner Training step."
 msgstr "ამ კრიტერიუმში არჩევანის ყველა ვარიანტი წაშლილია. კრიტერიუმი ასევე ამოღებულია მსმენელთა სწავლების ეტაპის პასუხების მაგალითებიდან."
 
 #: xblock/static/dist/openassessment-studio.d576fb212cefa2e4b720.js:25
@@ -534,9 +508,7 @@ msgstr "კრიტერიუმი წაშლილია"
 
 #: xblock/static/dist/openassessment-studio.d576fb212cefa2e4b720.js:25
 #: xblock/static/js/src/studio/oa_edit_listeners.js:216
-msgid ""
-"You have deleted a criterion. The criterion has been removed from the "
-"example responses in the Learner Training step."
+msgid "You have deleted a criterion. The criterion has been removed from the example responses in the Learner Training step."
 msgstr "კრიტერიუმი წაშლილია. კრიტერიუმი ამოღებულია სასწავლო ეტაპის პასუხების მაგალითებიდან."
 
 #: xblock/static/dist/openassessment-studio.d576fb212cefa2e4b720.js:25
@@ -546,9 +518,7 @@ msgstr "გაფრთხილება"
 
 #: xblock/static/dist/openassessment-studio.d576fb212cefa2e4b720.js:25
 #: xblock/static/js/src/studio/oa_edit_listeners.js:395
-msgid ""
-"Changes to steps that are not selected as part of the assignment will not be"
-" saved."
+msgid "Changes to steps that are not selected as part of the assignment will not be saved."
 msgstr "საფეხურებში, რომლებიც არ არიან მონიშნული, როგორც მოცემული დავალების ნაწილი, ცვლილებები არ შეინახება."
 
 #: xblock/static/dist/openassessment-studio.d576fb212cefa2e4b720.js:25
@@ -559,25 +529,23 @@ msgstr "დაუშვებელია ფაილის ტიპები�
 #: xblock/static/dist/openassessment-studio.d576fb212cefa2e4b720.js:25
 #: xblock/static/js/src/studio/oa_edit_settings.js:101
 msgid "The following file types are not allowed: "
-msgstr "შემდეგი ტიპის ფაილები ნებადართული არ არის:"
+msgstr "შემდეგი ტიპის ფაილები ნებადართული არ არის: "
 
 #: xblock/static/dist/openassessment-studio.d576fb212cefa2e4b720.js:25
 #: xblock/static/js/src/studio/oa_edit.js:183
 msgid "Save Unsuccessful"
-msgstr ""
+msgstr "შენახვა წარუმატებელი"
 
 #: xblock/static/dist/openassessment-studio.d576fb212cefa2e4b720.js:25
 #: xblock/static/js/src/studio/oa_edit.js:184
 msgid "Errors detected on the following tabs: "
-msgstr ""
+msgstr "შეცდომები აღმოჩენილია შემდეგ ჩანართებზე: "
 
 #: xblock/static/dist/openassessment-studio.d576fb212cefa2e4b720.js:25
-msgid ""
-"This ORA has already been released. Changes will only affect learners making"
-" new submissions. Existing submissions will not be modified by this change."
-msgstr ""
+msgid "This ORA has already been released. Changes will only affect learners making new submissions. Existing submissions will not be modified by this change."
+msgstr "ეს ORA უკვე გამოვიდა. ცვლილებები გავლენას მოახდენს მხოლოდ მოსწავლეებზე, რომლებიც აკეთებენ ახალ წარდგენას. არსებული წარდგენები არ შეიცვლება ამ ცვლილებით."
 
 #: xblock/static/dist/openassessment-studio.d576fb212cefa2e4b720.js:25
 #: xblock/static/js/src/studio/oa_edit.js:319
 msgid "error count: "
-msgstr ""
+msgstr "შეცდომების რაოდენობა: "
