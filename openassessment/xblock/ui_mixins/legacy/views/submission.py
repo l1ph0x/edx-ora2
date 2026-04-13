@@ -153,7 +153,7 @@ def save_status(config, submission_info):
     Returns:
         unicode
     """
-    return config.translate("Draft saved!") if submission_info.has_saved else config.translate("Response not started.")
+    return config.translate("სამუშაო ვერსია შენახულია!") if submission_info.has_saved else config.translate("პასუხი ჯერ არ დაწყებულა.")
 
 
 def get_submission_context(config, submission_info):

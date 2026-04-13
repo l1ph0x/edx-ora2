@@ -13,7 +13,7 @@ msgstr ""
 "Project-Id-Version: edx-platform\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-01-14 18:37+0000\n"
-"PO-Revision-Date: 2026-04-13 14:13+0400\n"
+"PO-Revision-Date: 2026-04-13 21:16+0400\n"
 "Last-Translator: Lasha Kokilashvili <lasha.kokilashvili@gmail.com>\n"
 "Language-Team: Georgian (http://app.transifex.com/open-edx/edx-platform/language/ka/)\n"
 "Language: ka\n"
@@ -103,7 +103,8 @@ msgstr "შეფასების ტიპი"
 msgid "Anonymous Scorer Id"
 msgstr "ანონიმური ბომბარდირის ID"
 
-#: data.py:917 templates/legacy/staff_area/oa_student_info_assessment_detail.html:59
+#: data.py:917
+#: templates/legacy/staff_area/oa_student_info_assessment_detail.html:59
 msgid "Overall Feedback"
 msgstr "მთლიანი უკუკავშირი"
 
@@ -191,11 +192,19 @@ msgstr "მიუთითეთ ამ საკითხზე პასუხ
 msgid "Allow Multiple Files"
 msgstr "მრავალი ფაილის დაშვება"
 
-#: templates/legacy/edit/oa_edit_basic_settings_list.html:52 templates/legacy/edit/oa_edit_basic_settings_list.html:93 templates/legacy/edit/oa_edit_basic_settings_list.html:131 templates/legacy/edit/oa_edit_basic_settings_list.html:157 templates/legacy/edit/oa_edit_peer_assessment.html:45
+#: templates/legacy/edit/oa_edit_basic_settings_list.html:52
+#: templates/legacy/edit/oa_edit_basic_settings_list.html:93
+#: templates/legacy/edit/oa_edit_basic_settings_list.html:131
+#: templates/legacy/edit/oa_edit_basic_settings_list.html:157
+#: templates/legacy/edit/oa_edit_peer_assessment.html:45
 msgid "False"
 msgstr "არა"
 
-#: templates/legacy/edit/oa_edit_basic_settings_list.html:53 templates/legacy/edit/oa_edit_basic_settings_list.html:94 templates/legacy/edit/oa_edit_basic_settings_list.html:132 templates/legacy/edit/oa_edit_basic_settings_list.html:158 templates/legacy/edit/oa_edit_peer_assessment.html:46
+#: templates/legacy/edit/oa_edit_basic_settings_list.html:53
+#: templates/legacy/edit/oa_edit_basic_settings_list.html:94
+#: templates/legacy/edit/oa_edit_basic_settings_list.html:132
+#: templates/legacy/edit/oa_edit_basic_settings_list.html:158
+#: templates/legacy/edit/oa_edit_peer_assessment.html:46
 msgid "True"
 msgstr "დიახ"
 
@@ -243,7 +252,9 @@ msgstr "დასაშვებია LaTeX ფორმატის პას�
 msgid "Specify whether learners can write LaTeX formatted strings"
 msgstr "მიუთითეთ, შეუძლიათ თუ არა მსმენელებს სტრიქონების LaTeX -ის ფორმატში დაწერა"
 
-#: templates/legacy/edit/oa_edit_basic_settings_list.html:102 templates/legacy/leaderboard/oa_leaderboard_show.html:8 templates/legacy/leaderboard/oa_leaderboard_waiting.html:10
+#: templates/legacy/edit/oa_edit_basic_settings_list.html:102
+#: templates/legacy/leaderboard/oa_leaderboard_show.html:8
+#: templates/legacy/leaderboard/oa_leaderboard_waiting.html:10
 msgid "Top Responses"
 msgstr "საუკეთესო პასუხები"
 
@@ -279,7 +290,9 @@ msgstr "რუბრიკის ჩვენება პასუხის დ
 msgid "Specify whether learners can see the rubric while they are working on their response."
 msgstr "მიუთითეთ, შეუძლიათ თუ არა მოსწავლეებს ნახონ რუბრიკა პასუხზე მუშაობის დროს."
 
-#: templates/legacy/edit/oa_edit_criterion.html:6 templates/legacy/staff_area/oa_student_info.html:122 templates/legacy/staff_area/oa_student_info_assessment_detail.html:25
+#: templates/legacy/edit/oa_edit_criterion.html:6
+#: templates/legacy/staff_area/oa_student_info.html:122
+#: templates/legacy/staff_area/oa_student_info_assessment_detail.html:25
 msgid "Criterion"
 msgstr "კრიტერიუმი"
 
@@ -287,7 +300,10 @@ msgstr "კრიტერიუმი"
 msgid "You cannot delete a criterion after the assignment has been released."
 msgstr "დავალების გაშვების შემდეგ კრიტერიუმის წაშლა შეუძლებელია."
 
-#: templates/legacy/edit/oa_edit_criterion.html:9 templates/legacy/edit/oa_edit_option.html:7 templates/legacy/edit/oa_edit_prompt.html:10 templates/legacy/edit/oa_training_example.html:10
+#: templates/legacy/edit/oa_edit_criterion.html:9
+#: templates/legacy/edit/oa_edit_option.html:7
+#: templates/legacy/edit/oa_edit_prompt.html:10
+#: templates/legacy/edit/oa_training_example.html:10
 msgid "Remove"
 msgstr "ამოღება"
 
@@ -315,7 +331,10 @@ msgstr "არცერთი"
 msgid "Optional"
 msgstr "არჩევითი"
 
-#: templates/legacy/edit/oa_edit_criterion.html:56 templates/legacy/oa_rubric.html:13 templates/legacy/student_training/student_training.html:93 xblock/studio_mixin.py:55
+#: templates/legacy/edit/oa_edit_criterion.html:56
+#: templates/legacy/oa_rubric.html:13
+#: templates/legacy/student_training/student_training.html:93
+#: xblock/studio_mixin.py:55
 msgid "Required"
 msgstr "სავადებულო"
 
@@ -327,7 +346,8 @@ msgstr "აირჩიეთ ზემოთ მოცემული ერთ
 msgid "Open Response Assessment"
 msgstr "ღია ტიპის პასუხის შეფასება"
 
-#: templates/legacy/edit/oa_edit_header_and_validation.html:8 templates/legacy/edit/oa_edit_prompt.html:7
+#: templates/legacy/edit/oa_edit_header_and_validation.html:8
+#: templates/legacy/edit/oa_edit_prompt.html:7
 msgid "Prompt"
 msgstr "მინიშნება"
 
@@ -412,11 +432,13 @@ msgstr "ეს ფუნქცია ჩართულია კურსის
 msgid "Peer Assessment Deadlines"
 msgstr "თანატოლების შეფასების ვადები"
 
-#: templates/legacy/edit/oa_edit_peer_assessment_schedule.html:10 templates/legacy/edit/oa_edit_self_assessment_schedule.html:10
+#: templates/legacy/edit/oa_edit_peer_assessment_schedule.html:10
+#: templates/legacy/edit/oa_edit_self_assessment_schedule.html:10
 msgid "Start Date"
 msgstr "დაწყების თარიღი"
 
-#: templates/legacy/edit/oa_edit_peer_assessment_schedule.html:19 templates/legacy/edit/oa_edit_self_assessment_schedule.html:19
+#: templates/legacy/edit/oa_edit_peer_assessment_schedule.html:19
+#: templates/legacy/edit/oa_edit_self_assessment_schedule.html:19
 msgid "Start Time"
 msgstr "დაწყების დრო"
 
@@ -424,11 +446,14 @@ msgstr "დაწყების დრო"
 msgid "The date and time when learners can begin assessing peer responses."
 msgstr "თარიღი და დრო, როდესაც მოსწავლეებს შეუძლიათ დაიწყონ თანატოლების პასუხების შეფასება."
 
-#: templates/legacy/edit/oa_edit_peer_assessment_schedule.html:31 templates/legacy/edit/oa_edit_self_assessment_schedule.html:31 templates/legacy/staff_area/oa_staff_area.html:119
+#: templates/legacy/edit/oa_edit_peer_assessment_schedule.html:31
+#: templates/legacy/edit/oa_edit_self_assessment_schedule.html:31
+#: templates/legacy/staff_area/oa_staff_area.html:119
 msgid "Due Date"
 msgstr "საბოლოო ვადა"
 
-#: templates/legacy/edit/oa_edit_peer_assessment_schedule.html:40 templates/legacy/edit/oa_edit_self_assessment_schedule.html:40
+#: templates/legacy/edit/oa_edit_peer_assessment_schedule.html:40
+#: templates/legacy/edit/oa_edit_self_assessment_schedule.html:40
 msgid "Due Time"
 msgstr "საბოლოო დრო"
 
@@ -620,7 +645,9 @@ msgstr "პასუხი"
 msgid "Not Selected"
 msgstr "არ არის არჩეული"
 
-#: templates/legacy/edit/oa_training_example_criterion.html:15 templates/legacy/oa_rubric.html:43 templates/legacy/student_training/student_training.html:128
+#: templates/legacy/edit/oa_training_example_criterion.html:15
+#: templates/legacy/oa_rubric.html:43
+#: templates/legacy/student_training/student_training.html:128
 msgid "points"
 msgstr "ქულები"
 
@@ -655,7 +682,12 @@ msgstr[0] ""
 msgid "More information about %(name)s"
 msgstr "მეტი ინფორმაცია %(name)s-ს შესახებ"
 
-#: templates/legacy/grade/oa_grade_cancelled.html:14 templates/legacy/grade/oa_grade_complete.html:15 templates/legacy/grade/oa_grade_complete.html:26 templates/legacy/grade/oa_grade_incomplete.html:14 templates/legacy/grade/oa_grade_not_started.html:14 templates/legacy/grade/oa_grade_waiting.html:14
+#: templates/legacy/grade/oa_grade_cancelled.html:14
+#: templates/legacy/grade/oa_grade_complete.html:15
+#: templates/legacy/grade/oa_grade_complete.html:26
+#: templates/legacy/grade/oa_grade_incomplete.html:14
+#: templates/legacy/grade/oa_grade_not_started.html:14
+#: templates/legacy/grade/oa_grade_waiting.html:14
 msgid "Your Grade"
 msgstr "თქვენი შეფასება"
 
@@ -685,7 +717,8 @@ msgstr ""
 "                                            %(points_earned)s ქულა შესაძლო მაქსიმალური %(points_possible)s ქულიდან\n"
 "                                        "
 
-#: templates/legacy/grade/oa_grade_complete.html:38 templates/legacy/response/oa_response.html:29
+#: templates/legacy/grade/oa_grade_complete.html:38
+#: templates/legacy/response/oa_response.html:29
 msgid "Your Response"
 msgstr "თქვენი პასუხი"
 
@@ -697,9 +730,25 @@ msgstr "თქვენი ატვირთვები"
 msgid "Assessments of Your Response"
 msgstr "თქვენი პასუხების შეფასებები"
 
-#: templates/legacy/grade/oa_grade_complete.html:50 templates/legacy/grade/oa_grade_complete.html:132 templates/legacy/grade/oa_grade_incomplete.html:28 templates/legacy/grade/oa_grade_waiting.html:28 templates/legacy/message/oa_message_cancelled.html:4 templates/legacy/message/oa_message_closed.html:4 templates/legacy/message/oa_message_complete.html:4
-#: templates/legacy/message/oa_message_incomplete.html:4 templates/legacy/peer/oa_peer_closed.html:33 templates/legacy/peer/oa_peer_complete.html:30 templates/legacy/peer/oa_peer_turbo_mode.html:40 templates/legacy/peer/oa_peer_turbo_mode_waiting.html:34 templates/legacy/peer/oa_peer_waiting.html:34 templates/legacy/response/oa_response_cancelled.html:31
-#: templates/legacy/response/oa_response_closed.html:29 templates/legacy/response/oa_response_submitted.html:30 templates/legacy/response/oa_response_team_already_submitted.html:25 templates/legacy/self/oa_self_closed.html:30 templates/legacy/student_training/student_training_closed.html:27
+#: templates/legacy/grade/oa_grade_complete.html:50
+#: templates/legacy/grade/oa_grade_complete.html:132
+#: templates/legacy/grade/oa_grade_incomplete.html:28
+#: templates/legacy/grade/oa_grade_waiting.html:28
+#: templates/legacy/message/oa_message_cancelled.html:4
+#: templates/legacy/message/oa_message_closed.html:4
+#: templates/legacy/message/oa_message_complete.html:4
+#: templates/legacy/message/oa_message_incomplete.html:4
+#: templates/legacy/peer/oa_peer_closed.html:33
+#: templates/legacy/peer/oa_peer_complete.html:30
+#: templates/legacy/peer/oa_peer_turbo_mode.html:40
+#: templates/legacy/peer/oa_peer_turbo_mode_waiting.html:34
+#: templates/legacy/peer/oa_peer_waiting.html:34
+#: templates/legacy/response/oa_response_cancelled.html:31
+#: templates/legacy/response/oa_response_closed.html:29
+#: templates/legacy/response/oa_response_submitted.html:30
+#: templates/legacy/response/oa_response_team_already_submitted.html:25
+#: templates/legacy/self/oa_self_closed.html:30
+#: templates/legacy/student_training/student_training_closed.html:27
 msgid "Status"
 msgstr "სტატუსი"
 
@@ -707,7 +756,8 @@ msgstr "სტატუსი"
 msgid "Overall Grade"
 msgstr "საერთო შეფასება"
 
-#: templates/legacy/grade/oa_grade_complete.html:70 templates/legacy/staff_area/oa_student_info_assessment_detail.html:28
+#: templates/legacy/grade/oa_grade_complete.html:70
+#: templates/legacy/staff_area/oa_student_info_assessment_detail.html:28
 msgid "Points"
 msgstr "ქულები"
 
@@ -791,7 +841,10 @@ msgstr "შეფასების მოლოდინში"
 msgid "You have completed your steps in the assignment, but some assessments still need to be done on your response. When the assessments of your response are complete, you will see feedback from everyone who assessed your response, and you will receive your final grade."
 msgstr "თქვენ დაასრულეთ დავალებაში არსებული საფეხურები, მაგრამ თქვენი პასუხები ჯერ კიდევ საჭიროებენ შემოწმებას. როდესაც პასუხების შემოწმება დასრულდება, თქვენ ნახავთ ყველა შემფასებლის მიერ დაწერილ უკუკავშირს და მიიღებთ საბოლოო ქულას."
 
-#: templates/legacy/instructor_dashboard/oa_grade_available_responses.html:15 templates/legacy/staff_area/oa_staff_area.html:16 templates/legacy/staff_area/oa_staff_area.html:18 templates/legacy/staff_area/oa_staff_area.html:153
+#: templates/legacy/instructor_dashboard/oa_grade_available_responses.html:15
+#: templates/legacy/staff_area/oa_staff_area.html:16
+#: templates/legacy/staff_area/oa_staff_area.html:18
+#: templates/legacy/staff_area/oa_staff_area.html:153
 msgid "Grade Available Responses"
 msgstr "ხელმისაწვდომი პასუხების შეფასება"
 
@@ -816,7 +869,9 @@ msgstr "ლოდინის ნაბიჯის დეტალების 
 msgid "%(num_points)s points"
 msgstr "%(num_points)s ქულა"
 
-#: templates/legacy/leaderboard/oa_leaderboard_show.html:24 templates/legacy/peer/oa_peer_assessment.html:84 templates/legacy/peer/oa_peer_turbo_mode.html:53
+#: templates/legacy/leaderboard/oa_leaderboard_show.html:24
+#: templates/legacy/peer/oa_peer_assessment.html:84
+#: templates/legacy/peer/oa_peer_turbo_mode.html:53
 msgid "Your peer's response to the prompt above"
 msgstr "თქვენი ჯგუფელის პასუხი ზემოთ მოცემულ საკითხზე"
 
@@ -856,7 +911,8 @@ msgstr "მიმდინარეობს დავალების შე�
 msgid "This assignment is in progress. Complete the learner training step to move on."
 msgstr "ეს დავალება შესრულების პროცესშია. შემდეგზე გადასასვლელად დაასრულეთ მსმენელის სწავლების საფეხური."
 
-#: templates/legacy/message/oa_message_incomplete.html:15 templates/legacy/message/oa_message_incomplete.html:33
+#: templates/legacy/message/oa_message_incomplete.html:15
+#: templates/legacy/message/oa_message_incomplete.html:33
 msgid "This assignment is in progress. Check back later when the assessment period has started."
 msgstr "მიმდინარეობს დავალების შესრულება. გადაამოწმეთ მოგვიანებით, შემოწმების პერიოდის დაწყების შემდეგ."
 
@@ -890,8 +946,7 @@ msgid ""
 "                                "
 msgstr ""
 "\n"
-"                                    მიმდინარეობს დავალების შესრულება. %(start_strong)sურთიერთშეფასების საფეხური მალე დაიხურება.%(end_strong)s შეფასდა ყველა გაგზავნილი ურთიერთშეფასების პასუხი. მოგვიანებით გადაამოწმეთ ხომ არ გამოაგზავნა რომელიმე მსმენელმა საკუთარი პასუხი. თქვენ კვლავ გჭირდებათ %(start_link)sურთიერთშეფასების%(end_link)s საფეხურის "
-"დასრულება.\n"
+"                                    მიმდინარეობს დავალების შესრულება. %(start_strong)sურთიერთშეფასების საფეხური მალე დაიხურება.%(end_strong)s შეფასდა ყველა გაგზავნილი ურთიერთშეფასების პასუხი. მოგვიანებით გადაამოწმეთ ხომ არ გამოაგზავნა რომელიმე მსმენელმა საკუთარი პასუხი. თქვენ კვლავ გჭირდებათ %(start_link)sურთიერთშეფასების%(end_link)s საფეხურის დასრულება.\n"
 "                                "
 
 #: templates/legacy/message/oa_message_incomplete.html:42
@@ -979,7 +1034,8 @@ msgstr "ამ საფეხურის ინსტრუქციები 
 msgid "This assignment has several steps. In the first step, you'll provide a response to the prompt. The other steps appear below the Your Response field."
 msgstr "ეს დავალება რამოდენიმე ნაბიჯისგან შედგება. პირველ ნაბიჯზე უნდა უპასუხოთ მითითებულ საკითხს. დანარჩენი ნაბიჯები გამოჩნდება თქვენი პასუხის შეტანის ველის ქვემოთ."
 
-#: templates/legacy/oa_base.html:37 templates/openassessmentblock/base.html:56 templates/openassessmentblock/base.html:100
+#: templates/legacy/oa_base.html:37 templates/openassessmentblock/base.html:56
+#: templates/openassessmentblock/base.html:100
 msgid "Loading"
 msgstr "ჩატვირთვა"
 
@@ -1007,7 +1063,8 @@ msgstr "კითხვა ამ განყოფილებისათვ�
 msgid "Files that were uploaded by your teammates:"
 msgstr "ფაილები, რომლებიც ატვირთულია თქვენი თანაგუნდელების მიერ:"
 
-#: templates/legacy/oa_team_uploaded_files.html:28 templates/legacy/oa_uploaded_file.html:34
+#: templates/legacy/oa_team_uploaded_files.html:28
+#: templates/legacy/oa_uploaded_file.html:34
 msgid "View the files associated with this submission:"
 msgstr "ამ პასუხთან დაკავშირებული ფაილების ნახვა:"
 
@@ -1066,19 +1123,32 @@ msgstr ""
 "მიმდინარეობს (%(num_must_grade)s %(review_number)s)\n"
 "                "
 
-#: templates/legacy/peer/oa_peer_assessment.html:75 templates/legacy/peer/oa_peer_turbo_mode.html:45
+#: templates/legacy/peer/oa_peer_assessment.html:75
+#: templates/legacy/peer/oa_peer_turbo_mode.html:45
 msgid "Read and assess the following response from one of your peers."
 msgstr "წაიკითხეთ და შეაფასეთ თქვენი ერთ ერთი ჯგუფელის პასუხი."
 
-#: templates/legacy/peer/oa_peer_assessment.html:87 templates/legacy/peer/oa_peer_turbo_mode.html:56 templates/legacy/self/oa_self_assessment.html:70 templates/legacy/staff_area/oa_staff_grade_learners_assessment.html:45 templates/legacy/staff_area/oa_staff_override_assessment.html:38 templates/legacy/staff_area/oa_student_info.html:63
+#: templates/legacy/peer/oa_peer_assessment.html:87
+#: templates/legacy/peer/oa_peer_turbo_mode.html:56
+#: templates/legacy/self/oa_self_assessment.html:70
+#: templates/legacy/staff_area/oa_staff_grade_learners_assessment.html:45
+#: templates/legacy/staff_area/oa_staff_override_assessment.html:38
+#: templates/legacy/staff_area/oa_student_info.html:63
 msgid "Associated Files"
 msgstr "დაკავშირებული ფაილები"
 
-#: templates/legacy/peer/oa_peer_assessment.html:101 templates/legacy/peer/oa_peer_turbo_mode.html:70 templates/legacy/self/oa_self_assessment.html:81 templates/legacy/staff_area/oa_staff_grade_learners_assessment.html:57 templates/legacy/staff_area/oa_staff_override_assessment.html:50
+#: templates/legacy/peer/oa_peer_assessment.html:101
+#: templates/legacy/peer/oa_peer_turbo_mode.html:70
+#: templates/legacy/self/oa_self_assessment.html:81
+#: templates/legacy/staff_area/oa_staff_grade_learners_assessment.html:57
+#: templates/legacy/staff_area/oa_staff_override_assessment.html:50
 msgid "We could not submit your assessment"
 msgstr "თქვენი შეფასების გაგზავნა ვერ მოხერხდა"
 
-#: templates/legacy/peer/oa_peer_cancelled.html:19 templates/legacy/response/oa_response_cancelled.html:21 templates/legacy/self/oa_self_cancelled.html:21 templates/legacy/student_training/student_training_cancelled.html:18
+#: templates/legacy/peer/oa_peer_cancelled.html:19
+#: templates/legacy/response/oa_response_cancelled.html:21
+#: templates/legacy/self/oa_self_cancelled.html:21
+#: templates/legacy/student_training/student_training_cancelled.html:18
 msgid "Cancelled"
 msgstr "გაუქმებულია"
 
@@ -1101,7 +1171,9 @@ msgstr "ამ საფეხურის ვადა ამოწურულ
 msgid "Completed"
 msgstr "დასრულებული"
 
-#: templates/legacy/peer/oa_peer_complete.html:31 templates/legacy/peer/oa_peer_turbo_mode.html:41 templates/legacy/peer/oa_peer_turbo_mode_waiting.html:36
+#: templates/legacy/peer/oa_peer_complete.html:31
+#: templates/legacy/peer/oa_peer_turbo_mode.html:41
+#: templates/legacy/peer/oa_peer_turbo_mode_waiting.html:36
 msgid "You have successfully completed all of the required peer assessments for this assignment. You may assess additional peer responses if you want to. Completing additional assessments will not affect your final grade."
 msgstr "თქვენ წარმატებით შეასრულეთ ამ დავალების სავალდებულო ურთიერთშეფასების რაოდენობა. სურვილის შემთხვევაში თქვენ შეგიძლიათ შეაფასოთ სხვა კურსელებიც. დამატებითი პასუხების შეფასება გავლენას არ მოახდენს თქვენს საბოლოო შეფასებაზე."
 
@@ -1113,7 +1185,8 @@ msgstr "შეფასებისთვის დამატებითი �
 msgid "Continue Assessing Peers"
 msgstr "განაგრძეთ ჯგუფის წევრების შეფასება"
 
-#: templates/legacy/peer/oa_peer_turbo_mode.html:26 templates/legacy/peer/oa_peer_turbo_mode_waiting.html:20
+#: templates/legacy/peer/oa_peer_turbo_mode.html:26
+#: templates/legacy/peer/oa_peer_turbo_mode_waiting.html:20
 #, python-format
 msgid ""
 "\n"
@@ -1128,7 +1201,10 @@ msgstr ""
 msgid "All submitted peer responses have been assessed. Check back later to see if more learners have submitted responses."
 msgstr "ჯგუფის წევრების ყველა გამოგზავნილი პასუხი შეფასებულია. მოგვიანებით გადაამოწმეთ, რომ ნახოთ კიდევ ხომ არ გამოგზავნეს მსმენელებმა საკუთარი პასუხები."
 
-#: templates/legacy/peer/oa_peer_unavailable.html:16 templates/legacy/response/oa_response_unavailable.html:17 templates/legacy/self/oa_self_unavailable.html:17 templates/legacy/student_training/student_training_unavailable.html:16
+#: templates/legacy/peer/oa_peer_unavailable.html:16
+#: templates/legacy/response/oa_response_unavailable.html:17
+#: templates/legacy/self/oa_self_unavailable.html:17
+#: templates/legacy/student_training/student_training_unavailable.html:16
 msgid "Not Available"
 msgstr "არ არის ხელმისაწვდომი"
 
@@ -1179,7 +1255,8 @@ msgstr ""
 "            <span id=\"oa_step_deadline_response\" class=\"date ora-datetime\" data-datetime=\"%(due_date)s\" data-string=\"due {date} (in %(time_until)s)\" data-timezone=\"%(user_timezone)s\" data-language=\"%(user_language)s\"></span>\n"
 "            "
 
-#: templates/legacy/response/oa_response.html:54 templates/legacy/self/oa_self_assessment.html:56
+#: templates/legacy/response/oa_response.html:54
+#: templates/legacy/self/oa_self_assessment.html:56
 msgid "In Progress"
 msgstr "მიმდინარეობს დამუშავება"
 
@@ -1274,11 +1351,13 @@ msgstr "გუნდის პასუხი "
 msgid "Your Response "
 msgstr "თქვენი პასუხი "
 
-#: templates/legacy/response/oa_response.html:177 templates/legacy/response/oa_response.html:247
+#: templates/legacy/response/oa_response.html:177
+#: templates/legacy/response/oa_response.html:247
 msgid "(Required)"
 msgstr "(აუცილებელია)"
 
-#: templates/legacy/response/oa_response.html:179 templates/legacy/response/oa_response.html:249
+#: templates/legacy/response/oa_response.html:179
+#: templates/legacy/response/oa_response.html:249
 msgid "(Optional)"
 msgstr "(სურვილისამებრ)"
 
@@ -1450,7 +1529,9 @@ msgstr ""
 "                         კომენტარები: %(comments)s\n"
 "                        "
 
-#: templates/legacy/response/oa_response_closed.html:19 templates/legacy/self/oa_self_closed.html:20 templates/legacy/student_training/student_training_closed.html:17
+#: templates/legacy/response/oa_response_closed.html:19
+#: templates/legacy/self/oa_self_closed.html:20
+#: templates/legacy/student_training/student_training_closed.html:17
 msgid "Incomplete"
 msgstr "არასრული"
 
@@ -1458,15 +1539,21 @@ msgstr "არასრული"
 msgid "The due date for this step has passed. This step is now closed. You can no longer submit a response or continue with this problem, and you will receive a grade of Incomplete. If you saved but did not submit a response, the response appears in the course records."
 msgstr "ამ საფეხურის ვადა ამოწურულია და ამჟამად ის დახურულია. თქვენ ვეღარ გაგზავნით პასუხს ან შეძლებთ ამ ამოცანის გაგრძელებას და მიიღებთ არასრულ საბოლოო შეფასებას. თუ თქვენ შეინახეთ, მაგრამ არ გაგიგზავნიათ პასუხი, ის გამოჩნდება სასწავლო კურსის ჩანაწერებში."
 
-#: templates/legacy/response/oa_response_graded.html:20 templates/legacy/response/oa_response_submitted.html:20 templates/legacy/self/oa_self_complete.html:18 templates/legacy/student_training/student_training_complete.html:17
+#: templates/legacy/response/oa_response_graded.html:20
+#: templates/legacy/response/oa_response_submitted.html:20
+#: templates/legacy/self/oa_self_complete.html:18
+#: templates/legacy/student_training/student_training_complete.html:17
 msgid "Complete"
 msgstr "დასრულებულია"
 
-#: templates/legacy/response/oa_response_graded.html:30 templates/legacy/response/oa_response_submitted.html:51 templates/legacy/self/oa_self_assessment.html:67
+#: templates/legacy/response/oa_response_graded.html:30
+#: templates/legacy/response/oa_response_submitted.html:51
+#: templates/legacy/self/oa_self_assessment.html:67
 msgid "Your response"
 msgstr "თქვენი პასუხი"
 
-#: templates/legacy/response/oa_response_graded.html:33 templates/legacy/response/oa_response_submitted.html:54
+#: templates/legacy/response/oa_response_graded.html:33
+#: templates/legacy/response/oa_response_submitted.html:54
 msgid "Your Uploaded Files"
 msgstr "თქვენს მიერ ატვირთული ფაილები"
 
@@ -1572,7 +1659,8 @@ msgstr "ამ საფეხურის ვადა ამოწურულ
 msgid "Staff Grade"
 msgstr "კურსის თანამშრომლების შეფასება"
 
-#: templates/legacy/staff_area/oa_staff_area.html:8 templates/legacy/staff_area/oa_staff_area.html:35
+#: templates/legacy/staff_area/oa_staff_area.html:8
+#: templates/legacy/staff_area/oa_staff_area.html:35
 msgid "Manage Individual Learners"
 msgstr "ცალკეული მსმენელების მართვა"
 
@@ -1580,7 +1668,8 @@ msgstr "ცალკეული მსმენელების მართ�
 msgid "Manage Team Responses"
 msgstr "გუნდის პასუხების მართვა"
 
-#: templates/legacy/staff_area/oa_staff_area.html:13 templates/legacy/staff_area/oa_staff_area.html:71
+#: templates/legacy/staff_area/oa_staff_area.html:13
+#: templates/legacy/staff_area/oa_staff_area.html:71
 msgid "View Assignment Statistics"
 msgstr "დავალების სტატისტიკის ნახვა"
 
@@ -1592,7 +1681,9 @@ msgstr "ახალი შეფასების გამოცდილე�
 msgid "View ORA in Studio"
 msgstr "ORA-ს ნახვა სტუდიაში"
 
-#: templates/legacy/staff_area/oa_staff_area.html:31 templates/legacy/staff_area/oa_staff_area.html:69 templates/legacy/staff_area/oa_staff_area.html:151
+#: templates/legacy/staff_area/oa_staff_area.html:31
+#: templates/legacy/staff_area/oa_staff_area.html:69
+#: templates/legacy/staff_area/oa_staff_area.html:151
 msgid "Close"
 msgstr "დახურვა"
 
@@ -1624,7 +1715,8 @@ msgstr "მდებარეობა"
 msgid "Learner Progress"
 msgstr "მსმენელის პროგრესი"
 
-#: templates/legacy/staff_area/oa_staff_area.html:94 templates/legacy/staff_area/oa_staff_area.html:117
+#: templates/legacy/staff_area/oa_staff_area.html:94
+#: templates/legacy/staff_area/oa_staff_area.html:117
 msgid "Problem Step"
 msgstr "დავალების საფეხური"
 
@@ -1640,7 +1732,8 @@ msgstr "თარიღები"
 msgid "Release Date"
 msgstr "გაშვების თარიღი"
 
-#: templates/legacy/staff_area/oa_staff_area.html:131 templates/legacy/staff_area/oa_staff_area.html:137
+#: templates/legacy/staff_area/oa_staff_area.html:131
+#: templates/legacy/staff_area/oa_staff_area.html:137
 msgid "N/A"
 msgstr "მონაცემები არ არის"
 
@@ -1667,7 +1760,8 @@ msgstr ""
 "პასუხი: %(team_name)s %(team_usernames)s\n"
 "                                    "
 
-#: templates/legacy/staff_area/oa_staff_grade_learners_assessment.html:30 templates/legacy/staff_area/oa_staff_override_assessment.html:20
+#: templates/legacy/staff_area/oa_staff_grade_learners_assessment.html:30
+#: templates/legacy/staff_area/oa_staff_override_assessment.html:20
 #, python-format
 msgid ""
 "\n"
@@ -1678,7 +1772,8 @@ msgstr ""
 "                                        პასუხი:  %(student_username)s\n"
 "                                    "
 
-#: templates/legacy/staff_area/oa_staff_grade_learners_assessment.html:34 templates/legacy/staff_area/oa_staff_override_assessment.html:24
+#: templates/legacy/staff_area/oa_staff_grade_learners_assessment.html:34
+#: templates/legacy/staff_area/oa_staff_override_assessment.html:24
 msgid "Learner Response"
 msgstr "მსმენელის პასუხი"
 
@@ -1686,11 +1781,14 @@ msgstr "მსმენელის პასუხი"
 msgid "The teams's response to the prompt above"
 msgstr "გუნდების პასუხი ზემოთ მოცემულ მოთხოვნაზე"
 
-#: templates/legacy/staff_area/oa_staff_grade_learners_assessment.html:41 templates/legacy/staff_area/oa_staff_override_assessment.html:32 templates/legacy/staff_area/oa_student_info.html:57
+#: templates/legacy/staff_area/oa_staff_grade_learners_assessment.html:41
+#: templates/legacy/staff_area/oa_staff_override_assessment.html:32
+#: templates/legacy/staff_area/oa_student_info.html:57
 msgid "The learner's response to the prompt above"
 msgstr "სტუდენტის პასუხი ზემოთ მითითებულ საკითხზე"
 
-#: templates/legacy/staff_area/oa_staff_grade_learners_assessment.html:64 templates/legacy/staff_area/oa_staff_override_assessment.html:57
+#: templates/legacy/staff_area/oa_staff_grade_learners_assessment.html:64
+#: templates/legacy/staff_area/oa_staff_override_assessment.html:57
 msgid "Submit assessment"
 msgstr "შეფასების გაგზავნა"
 
@@ -1721,7 +1819,8 @@ msgstr "გადალახეთ ამ გუნდის ამჟამი
 msgid "Team Response"
 msgstr "გუნდის პასუხი"
 
-#: templates/legacy/staff_area/oa_staff_override_assessment.html:34 templates/legacy/staff_area/oa_student_info.html:59
+#: templates/legacy/staff_area/oa_staff_override_assessment.html:34
+#: templates/legacy/staff_area/oa_student_info.html:59
 msgid "The team's response to the prompt above"
 msgstr "გუნდის პასუხი ზემოთ მოცემულ მოთხოვნაზე"
 
@@ -1947,7 +2046,7 @@ msgstr "უკუკავშირი"
 
 #: templates/legacy/staff_area/oa_student_info_assessment_detail.html:29
 msgid "Points Possible"
-msgstr "სავარაუდო ქულები"
+msgstr "შესაძლო ქულები"
 
 #: templates/legacy/student_training/student_training.html:18
 msgid "Learn to Assess Responses"
@@ -1992,7 +2091,8 @@ msgstr ""
 "            <span id=\"oa_step_deadline\" class=\"date ora-datetime\" data-datetime=\"%(due_date)s\" data-string=\"due {date} (in %(time_until)s)\" data-timezone=\"%(user_timezone)s\" data-language=\"%(user_language)s\"></span>\n"
 "            "
 
-#: templates/legacy/student_training/student_training.html:58 templates/legacy/student_training/student_training.html:66
+#: templates/legacy/student_training/student_training.html:58
+#: templates/legacy/student_training/student_training.html:66
 msgid "Learning to Assess Responses"
 msgstr "პასუხების შეფასების შესწავლა"
 
@@ -2381,3 +2481,19 @@ msgstr "საუკეთესო პასუხების მნიშვ�
 #: xblock/utils/validation.py:379
 msgid "The submission format is invalid."
 msgstr "პასუხის არასწორი ფორმატი."
+
+# Newly added
+msgid "Submission UUID"
+msgstr "წარდგენა UUID"
+
+msgid "Points Earned"
+msgstr "მიღებული ქულები"
+
+msgid "Scored By"
+msgstr "შეფასდა მიერ"
+
+msgid "Scored At"
+msgstr "შეფასდა დროს"
+
+msgid "Score Type"
+msgstr "ქულის ტიპი"

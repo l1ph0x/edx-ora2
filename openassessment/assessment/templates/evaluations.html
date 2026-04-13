@@ -1,16 +1,36 @@
-<h3>Evaluations for {{ student_id }} > {{ course_id }} > {{ item_id }}:</h3>
+{% load i18n %}
+
+<h3>
+    {% blocktrans %}
+    Evaluations for {{ student_id }} > {{ course_id }} > {{ item_id }}:
+    {% endblocktrans %}
+</h3>
+
 {{ error }} <br/>
-{{ evaluations|length }} total evaluations. <br/>
+
+{% blocktrans count total=evaluations|length %}
+{{ total }} total evaluation.
+{% plural %}
+{{ total }} total evaluations.
+{% endblocktrans %}
 <br/>
-<table border=1>
-    <th>Submission UUID</th>
-    <th>Points Earned</th>
-    <th>Points Possible</th>
-    <th>Scored By</th>
-    <th>Scored At</th>
-    <th>Score Type</th>
-    <th>Feedback</th>
-    {% for evaluation in evaluations%}
+
+<br/>
+
+<table border="1">
+    <thead>
+        <tr>
+            <th>{% trans "Submission UUID" %}</th>
+            <th>{% trans "Points Earned" %}</th>
+            <th>{% trans "Points Possible" %}</th>
+            <th>{% trans "Scored By" %}</th>
+            <th>{% trans "Scored At" %}</th>
+            <th>{% trans "Score Type" %}</th>
+            <th>{% trans "Feedback" %}</th>
+        </tr>
+    </thead>
+    <tbody>
+        {% for evaluation in evaluations %}
         <tr>
             <td>{{ evaluation.submission_uuid }}</td>
             <td>{{ evaluation.points_earned }}</td>
@@ -20,5 +40,6 @@
             <td>{{ evaluation.score_type }}</td>
             <td>{{ evaluation.feedback }}</td>
         </tr>
-    {% endfor %}
+        {% endfor %}
+    </tbody>
 </table>

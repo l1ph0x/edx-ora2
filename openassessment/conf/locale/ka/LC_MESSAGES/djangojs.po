@@ -11,7 +11,7 @@ msgstr ""
 "Project-Id-Version: edx-platform\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-01-14 18:37+0000\n"
-"PO-Revision-Date: 2026-04-13 14:13+0400\n"
+"PO-Revision-Date: 2026-04-13 21:17+0400\n"
 "Last-Translator: Lasha Kokilashvili <lasha.kokilashvili@gmail.com>\n"
 "Language-Team: Georgian (http://app.transifex.com/open-edx/edx-platform/language/ka/)\n"
 "Language: ka\n"
@@ -259,7 +259,7 @@ msgstr "თქვენი ფაილი წაიშალა ან შე�
 #: xblock/static/dist/openassessment-lms.b328608c93fb0f4c9b64.js:377
 #: xblock/static/js/src/lms/oa_response.js:439
 msgid "Saving draft"
-msgstr "გადანახული მონახაზი"
+msgstr "სამუშაო ვერსია ინახება"
 
 #: xblock/static/dist/openassessment-lms.b328608c93fb0f4c9b64.js:377
 #: xblock/static/js/src/lms/oa_response.js:446
@@ -269,12 +269,12 @@ msgstr "თქვენი პასუხის შენახვის, ა�
 #: xblock/static/dist/openassessment-lms.b328608c93fb0f4c9b64.js:377
 #: xblock/static/js/src/lms/oa_response.js:461
 msgid "Saving draft..."
-msgstr "მონახაზის შენახვა..."
+msgstr "სამუშაო ვერსია ინახება..."
 
 #: xblock/static/dist/openassessment-lms.b328608c93fb0f4c9b64.js:377
 #: xblock/static/js/src/lms/oa_response.js:477
 msgid "Draft saved!"
-msgstr "მონახაზი შენახულია!"
+msgstr "სამუშაო ვერსია შენახულია!"
 
 #: xblock/static/dist/openassessment-lms.b328608c93fb0f4c9b64.js:377
 #: xblock/static/js/src/lms/oa_response.js:490
@@ -294,7 +294,7 @@ msgstr "ახლა თქვენ აპირებთ თქვენი �
 #: xblock/static/dist/openassessment-lms.b328608c93fb0f4c9b64.js:377
 #: xblock/static/js/src/lms/oa_response.js:589
 msgid "Individual file size must be {max_files_mb}MB or less."
-msgstr "ფაილის ინდივიდუალური ზომა უნდა იყოს {max_files_mb} მბ ან ნაკლები."
+msgstr "ფაილის ინდივიდუალური ზომა უნდა იყოს {max_files_mb}MB ან ნაკლები."
 
 #: xblock/static/dist/openassessment-lms.b328608c93fb0f4c9b64.js:377
 #: xblock/static/js/src/lms/oa_response.js:603
@@ -433,7 +433,7 @@ msgstr "არ იტვირთება"
 #: xblock/static/dist/openassessment-studio.d576fb212cefa2e4b720.js:25
 #: xblock/static/js/src/studio/oa_tiny_mce.js:66
 msgid "Paragraph"
-msgstr "პარაგრაფი"
+msgstr "აბზაცი"
 
 #: xblock/static/dist/openassessment-studio.d576fb212cefa2e4b720.js:25
 #: xblock/static/js/src/studio/oa_tiny_mce.js:66
@@ -463,7 +463,7 @@ msgstr "სათაური 6"
 #: xblock/static/dist/openassessment-studio.d576fb212cefa2e4b720.js:25
 #: xblock/static/js/src/studio/oa_container_item.js:43
 msgid "Unnamed Option"
-msgstr "უსახელო ოპერაცია"
+msgstr "უსახელო ოფცია"
 
 #: xblock/static/dist/openassessment-studio.d576fb212cefa2e4b720.js:25
 #: xblock/static/js/src/studio/oa_container_item.js:53
