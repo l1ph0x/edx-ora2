@@ -215,7 +215,7 @@ def resolve_dates(start, end, date_ranges, _):
             raise DateValidationError(msg)
 
         if step_end > prev_end:
-            msg = _("This step's due date '{due}' cannot be later than the next step's due date '{prev}'.").format(
+            msg = _("ამ ნაბიჯის დასრულების თარიღი '{due}' არ შეიძლება იყოს შემდეგი ნაბიჯის დასრულების თარიღზე '{prev}' გვიან.").format(
                 due=step_end, prev=prev_end
             )
             raise DateValidationError(msg)

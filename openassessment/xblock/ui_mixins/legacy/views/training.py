@@ -40,7 +40,7 @@ def render_student_training(api_data):
         path, context = training_path_and_context(api_data)
     except Exception:  # pylint: disable=broad-except
         submission_uuid = api_data.submission_data.submission_uuid
-        msg = f"Could not render Learner Training step for submission {submission_uuid}."
+        msg = f"ვერ მოხერხდა სტუდენტის სავარჯიშო ეტაპის ასახვა ნამუშევრისთვის {submission_uuid}."
         logger.exception(msg)
         return config_data.render_error(config_data.translate("წარმოიქმნა მოულოდნელი შეცდომა."))
     else:

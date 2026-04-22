@@ -26,9 +26,9 @@ def render_self_assessment(api_data):
     try:
         path, context = self_path_and_context(api_data)
     except Exception:  # pylint: disable=broad-except
-        msg = f"Could not retrieve self assessment for submission {submission_uuid}"
+        msg = f"ვერ მოხერხდა თვითშეფასების მიღება ამ ნამუშევრისთვის {submission_uuid}"
         logger.exception(msg)
-        return api_data.config_data.render_error(translate("An unexpected error occurred."))
+        return api_data.config_data.render_error(translate("მოულოდნელი შეცდომა წარმოიქმნა."))
     else:
         return api_data.config_data.render_assessment(path, context)
 

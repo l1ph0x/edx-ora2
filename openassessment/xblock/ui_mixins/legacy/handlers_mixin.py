@@ -106,7 +106,7 @@ class LegacyHandlersMixin:
             return (
                 False,
                 "EBADARGS",
-                self.config_data.translate('"submission" required to submit answer.'),
+                self.config_data.translate('"submission" აუცილებელია პასუხის წარსადგენად.'),
             )
         try:
             submission = submissions_actions.submit(
@@ -125,35 +125,34 @@ class LegacyHandlersMixin:
             return False, 'EBADARGS', str(e)
         except StudioPreviewException:
             status_text = self.config_data.translate(
-                'To submit a response, view this component in Preview or Live mode.'
+                'პასუხის წარსადგენად ნახეთ ეს კომპონენტი წინასწარი გადახედვის ან ცოცხალ რეჟიმში.'
             )
             return False, 'ENOPREVIEW', status_text
         except MultipleSubmissionsException:
-            status_text = self.config_data.translate('Multiple submissions are not allowed.')
+            status_text = self.config_data.translate('რამდენიმეჯერ წარდგენა ნებადართული არ არის.')
             return False, 'ENOMULTI', status_text
         except AnswerTooLongException:
             max_size = f"({int(submissions_api.Submission.MAXSIZE / 1024)} KB)"
-            base_error = self.config_data.translate("Response exceeds maximum allowed size.")
+            base_error = self.config_data.translate("პასუხი აჭარბებს მაქსიმალურ დასაშვებ ზომას.")
             extra_info = self.config_data.translate(
-                "Note: if you have a spellcheck or grammar check browser extension, "
-                "try disabling, reloading, and reentering your response before submitting."
+                "შენიშვნა: თუ გაქვთ მართლწერის ან გრამატიკის შემოწმების ბრაუზერის გაფართოება, "
+                "სცადეთ მისი გამორთვა, გვერდის განახლება და პასუხის ხელახლა შეყვანა წარდგენამდე."
             )
             status_text = f"{base_error} {max_size} {extra_info}"
             return False, 'EANSWERLENGTH', status_text
         except submissions_api.SubmissionRequestError:
             status_text = self.config_data.translate(
-                'The submissions API reported an invalid request error '
-                'when submitting a response'
+                'წარდგენის API-მ დააფიქსირა არასწორი მოთხოვნის შეცდომა პასუხის წარდგენისას'
             )
             return False, 'EBADFORM', status_text
         except EmptySubmissionError:
             status_text = self.config_data.translate(
-                'Submission cannot be empty. '
-                'Please refresh the page and try again.'
+                'პასუხი არ შეიძლება იყოს ცარიელი. '
+                'გთხოვთ განაახლოთ გვერდი და სცადოთ თავიდან.'
             )
             return False, 'EEMPTYSUB', status_text
         except SubmitInternalError:
-            status_text = self.config_data.translate('API returned unclassified exception.')
+            status_text = self.config_data.translate('API-მ დააბრუნა დაუკლასიფიცირებელი გამონაკლისი.')
             return False, 'EUNKNOWN', status_text
 
     @XBlock.json_handler
@@ -162,7 +161,7 @@ class LegacyHandlersMixin:
         if 'submission' not in data:
             return {
                 'success': False,
-                'msg': self.config_data.translate("Submission data missing. Please contact support staff.")
+                'msg': self.config_data.translate("წარდგენის მონაცემები დაკარგულია. გთხოვთ დაუკავშირდეთ მხარდაჭერის ჯგუფს.")
             }
         student_submission_data = data['submission']
         try:
@@ -170,7 +169,7 @@ class LegacyHandlersMixin:
         except SubmissionValidationException as exc:
             return {'success': False, 'msg': str(exc)}
         except DraftSaveException:
-            return {'success': False, 'msg': self.config_data.translate("Please contact support staff.")}
+            return {'success': False, 'msg': self.config_data.translate("გთხოვთ დაუკავშირდეთ მხარდაჭერის ჯგუფს.")}
         else:
             return {'success': True, 'msg': ''}
 
@@ -181,7 +180,7 @@ class LegacyHandlersMixin:
         if not serializer.is_valid():
             return {
                 'success': False,
-                'msg': self.config_data.translate('File descriptions were not submitted.'),
+                'msg': self.config_data.translate('ფაილის აღწერილობები არ იყო წარდგენილი.'),
             }
 
         try:
@@ -193,7 +192,7 @@ class LegacyHandlersMixin:
         except FileUploadError:
             return {
                 'success': False,
-                'msg': self.config_data.translate("Files metadata could not be saved.")
+                'msg': self.config_data.translate("ფაილების მეტამონაცემების შენახვა ვერ მოხერხდა.")
             }
         else:
             return {'success': True, 'msg': ''}
@@ -203,7 +202,7 @@ class LegacyHandlersMixin:
         if "contentType" not in data or "filename" not in data:
             return {
                 "success": False,
-                "msg": self.config_data.translate("There was an error uploading your file."),
+                "msg": self.config_data.translate("თქვენი ფაილის ატვირთვისას მოხდა შეცდომა."),
             }
         file_index = _safe_read_file_index(data, 0)
         try:
@@ -217,22 +216,22 @@ class LegacyHandlersMixin:
         except OnlyOneFileAllowedException:
             return {
                 "success": False,
-                "msg": self.config_data.translate("Only a single file upload is allowed for this assessment."),
+                "msg": self.config_data.translate("ამ დავალებისთვის ნებადართულია მხოლოდ ერთი ფაილის ატვირთვა."),
             }
         except UnsupportedFileTypeException:
             return {
                 "success": False,
                 "msg": self.config_data.translate(
-                    "File upload failed: unsupported file type."
-                    "Only the supported file types can be uploaded."
-                    "If you have questions, please reach out to the course team."
+                    "ფაილის ატვირთვა ვერ მოხერხდა: ფაილის ტიპი მხარდაჭერილი არ არის. "
+                    "მხოლოდ მხარდაჭერილი ფაილის ტიპების ატვირთვაა შესაძლებელი. "
+                    "კითხვების შემთხვევაში, გთხოვთ მიმართოთ კურსის გუნდს."
                 ),
             }
 
         except FileUploadError:
             return {
                 "success": False,
-                "msg": self.config_data.translate("Error retrieving upload URL."),
+                "msg": self.config_data.translate("ატვირთვის URL-ის მიღების შეცდომა."),
             }
         else:
             return {'success': True, 'url': url}
@@ -257,23 +256,7 @@ class LegacyHandlersMixin:
     @XBlock.json_handler
     @verify_assessment_parameters
     def peer_assess(self, data, suffix=""):  # pylint: disable=unused-argument
-        """Place a peer assessment into OpenAssessment system
-
-        Assess a Peer Submission.  Performs basic workflow validation to ensure
-        that an assessment can be performed as this time.
-
-        Args:
-            data (dict): A dictionary containing information required to create
-                a new peer assessment.  This dict should have the following attributes:
-                `submission_uuid` (string): The unique identifier for the submission being assessed.
-                `options_selected` (dict): Dictionary mapping criterion names to option values.
-                `overall_feedback` (unicode): Written feedback for the submission as a whole.
-                `criterion_feedback` (unicode): Written feedback per the criteria for the submission.
-
-        Returns:
-            Dict with keys "success" (bool) indicating success/failure.
-            and "msg" (unicode) containing additional information if an error occurs.
-        """
+        """Place a peer assessment into OpenAssessment system"""
         try:
             peer_assess(
                 data['options_selected'],
@@ -288,40 +271,30 @@ class LegacyHandlersMixin:
             return {
                 'success': False,
                 'msg': self.config_data.translate(
-                    'You must submit a response before you can perform a peer assessment.'
+                    'თქვენ უნდა წარადგინოთ პასუხი სანამ შეძლებთ სხვების შეფასებას.'
                 )
             }
         except ServerClientUUIDMismatchException:
             return {
                 'success': False,
                 'msg': self.config_data.translate(
-                    'This feedback has already been submitted or the submission has been cancelled.'
+                    'ეს უკუკავშირი უკვე წარდგენილია ან წარდგენა გაუქმებულია.'
                 )
             }
         except (PeerAssessmentRequestError, PeerAssessmentWorkflowError, PeerAssessmentInternalError):
             return {
                 'success': False,
-                'msg': self.config_data.translate('Your peer assessment could not be submitted.')
+                'msg': self.config_data.translate('თქვენი სხვების შეფასების წარდგენა ვერ მოხერხდა.')
             }
         except AssessmentWorkflowError:
-            return {'success': False, 'msg': self.config_data.translate('Could not update workflow status.')}
+            return {'success': False, 'msg': self.config_data.translate('სამუშაო ნაკადის სტატუსის განახლება ვერ მოხერხდა.')}
         else:
             return {"success": True, "msg": ""}
 
     @XBlock.json_handler
     @verify_assessment_parameters
     def self_assess(self, data, suffix=""):  # pylint: disable=unused-argument
-        """
-        Create a self-assessment for a submission.
-
-        Args:
-            data (dict): Must have the following keys:
-                options_selected (dict): Dictionary mapping criterion names to option values.
-
-        Returns:
-            Dict with keys "success" (bool) indicating success/failure
-            and "msg" (unicode) containing additional information if an error occurs.
-        """
+        """Create a self-assessment for a submission."""
         def failure_response(reason):
             return {'success': False, 'msg': self.config_data.translate(reason)}
 
@@ -335,56 +308,36 @@ class LegacyHandlersMixin:
                 self.self_assessment_data,
             )
         except ReviewerMustHaveSubmittedException:
-            return failure_response('You must submit a response before you can perform a self-assessment.')
+            return failure_response('თქვენ უნდა წარადგინოთ პასუხი სანამ შეძლებთ თვითშეფასების შესრულებას.')
         except (
             SelfAssessmentRequestError,
             AssessmentWorkflowRequestError,
             SelfAssessmentInternalError,
             AssessmentWorkflowInternalError
         ):
-            return failure_response('Your self assessment could not be submitted.')
+            return failure_response('თქვენი თვითშეფასების წარდგენა ვერ მოხერხდა.')
         else:
             return {'success': True, 'msg': ''}
 
     @XBlock.json_handler
     def training_assess(self, data, suffix=""):  # pylint: disable=unused-argument
-        """
-        Compare the scores given by the student with those given by the course author.
-        If they match, update the training workflow.  The client can then reload this
-        step to view the next essay or the completed step.
-
-        Currently, we return a boolean indicating whether the student assessed correctly
-        or not.  However, the student training API provides the exact criteria that the student
-        scored incorrectly, as well as the "correct" options for those criteria.
-        In the future, we may expose this in the UI to provide more detailed feedback.
-
-        Args:
-            data (dict): Must have the following keys:
-                options_selected (dict): Dictionary mapping criterion names to option values.
-
-        Returns:
-            Dict with keys:
-                * "success" (bool) indicating success or error
-                * "msg" (unicode) containing additional information if an error occurs.
-                * "correct" (bool) indicating whether the student scored the assessment correctly.
-
-        """
+        """Compare the scores given by the student with those given by the course author."""
         def failure_response(message):
             return {"success": False, "msg": self.config_data.translate(message)}
 
         if "options_selected" not in data:
-            return failure_response("Missing options_selected key in request.")
+            return failure_response("მოთხოვნაში აკლია options_selected გასაღები.")
         if not isinstance(data["options_selected"], dict):
-            return failure_response("options_selected must be a dictionary.")
+            return failure_response("options_selected უნდა იყოს ლექსიკონი (dictionary).")
 
         try:
             corrections = training_assess(data['options_selected'], self.config_data, self.workflow_data)
         except StudentTrainingError:
-            return failure_response("Your scores could not be checked.")
+            return failure_response("თქვენი ქულების შემოწმება ვერ მოხერხდა.")
         except AssessmentWorkflowError:
-            return failure_response("Could not update workflow status.")
+            return failure_response("სამუშაო ნაკადის სტატუსის განახლება ვერ მოხერხდა.")
         except Exception:  # pylint: disable=broad-except
-            return failure_response("An unexpected error occurred.")
+            return failure_response("მოხდა მოულოდნელი შეცდომა.")
 
         return {
             "success": True,
@@ -396,14 +349,12 @@ class LegacyHandlersMixin:
     @require_course_staff("STUDENT_INFO")
     @verify_assessment_parameters
     def staff_assess(self, data, suffix=""):  # pylint: disable=unused-argument
-        """
-        Create a staff assessment for a team or individual submission.
-        """
+        """Create a staff assessment for a team or individual submission."""
         def failure_response(reason):
             return {'success': False, 'msg': self.config_data.translate(reason)}
 
         if 'submission_uuid' not in data:
-            return failure_response('The submission ID of the submission being assessed was not found.')
+            return failure_response('შესაფასებელი ნამუშევრის ID ვერ მოიძებნა.')
 
         try:
             staff_assess(
@@ -416,15 +367,13 @@ class LegacyHandlersMixin:
                 self.staff_assessment_data,
             )
         except (StaffAssessmentRequestError, StaffAssessmentInternalError):
-            return failure_response('Your team assessment could not be submitted.')
+            return failure_response('თქვენი გუნდური შეფასების წარდგენა ვერ მოხერხდა.')
         return {'success': True, 'msg': ''}
 
     # Utils
 
     @XBlock.json_handler
     def get_student_username(self, data, suffix=""):  # pylint: disable=unused-argument
-        """
-        Gets the username of the current student for use in team lookup.
-        """
+        """Gets the username of the current student for use in team lookup."""
         anonymous_id = self.xmodule_runtime.anonymous_student_id
         return {"username": self.get_username(anonymous_id)}

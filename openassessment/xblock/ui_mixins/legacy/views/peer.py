@@ -57,12 +57,12 @@ def peer_context(config_data, step_data, self_assessment_data, peer_sub=None):
         count = step_data.has_finished[1]
 
         if step_data.continue_grading:
-            context_dict["submit_button_text"] = translate("Submit your assessment and review another response")
+            context_dict["submit_button_text"] = translate("წარადგინეთ თქვენი შეფასება და გადახედეთ თანაჯგუფელ(ებ)ის პასუხ(ებ)ს")
         elif assessment["must_grade"] - count == 1:
-            context_dict["submit_button_text"] = translate("Submit your assessment and move to next step")
+            context_dict["submit_button_text"] = translate("წარადგინეთ თქვენი შეფასება და გადადით შემდეგ ნაბიჯზე")
         else:
             context_dict["submit_button_text"] = translate(
-                "Submit your assessment and move to response #{response_number}"
+                "წარადგინეთ თქვენი შეფასება და გადადით პასუხზე #{response_number}"
             ).format(response_number=(count + 2))
 
         context_dict.update(
